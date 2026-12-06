@@ -1,6 +1,6 @@
 # NAME:Mohammed Shabeeb
 # SEM/SEC:3C
-# Pandas Assignment 
+# Pandas & Flight Price Assignment 
 
 ## Overview
 This project contains solutions to all 13 Pandas assignment questions using Python, Pandas, and NumPy.
